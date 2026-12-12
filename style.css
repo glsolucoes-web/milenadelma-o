@@ -530,3 +530,96 @@ section {
     font-size: 2.7rem;
   }
 }
+
+/* Scroll suave nativo como fallback */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px; /* Evita que a navbar cubra o título da seção */
+}
+
+/* Barra de progresso dourada bem fina no topo */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--gold), #DFBD85);
+  z-index: 1001;
+  transition: width 0.1s ease-out;
+}
+
+/* Efeito de linha dourada nos links do menu */
+.nav-links a:not(.btn-nav) {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-links a:not(.btn-nav)::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 1.5px;
+  background-color: var(--gold);
+  transition: width 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.nav-links a:not(.btn-nav):hover::after,
+.nav-links a:not(.btn-nav).active-link::after {
+  width: 100%;
+}
+
+.nav-links a:not(.btn-nav).active-link {
+  color: var(--gold);
+}
+
+/* Navbar mais compacta ao rolar a página */
+.navbar.scrolled {
+  padding: 12px 0;
+  box-shadow: 0 8px 25px rgba(74, 51, 38, 0.06);
+  background-color: rgba(249, 246, 242, 0.97);
+}
+
+/* Animação suave quando a seção é acessada pelo menu */
+@keyframes sectionFocus {
+  0% {
+    opacity: 0.65;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-animate-focus {
+  animation: sectionFocus 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Efeito de brilho sutil (shimmer) no botão principal */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transition: left 0.65s ease;
+}
+
+.btn-primary:hover::before {
+  left: 130%;
+}
