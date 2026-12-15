@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- AOS (Animate On Scroll) -->
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
@@ -49,8 +49,8 @@
       <div class="hero-text" data-aos="fade-up" data-aos-duration="1000">
         <span class="pill-tag">BIOMEDICINA ESTÉTICA AVANÇADA • BOTUCATU</span>
         <h1>
-          Realçando sua beleza com
-          <span class="script-accent">ciência e naturalidade</span>
+          Realçando sua beleza com<br>
+          <span class="accent-title">ciência e naturalidade</span>
         </h1>
         <p>
           Protocolos personalizados desenvolvidos com rigor científico para valorizar seus traços e cuidar da saúde da sua pele com segurança.
@@ -64,9 +64,9 @@
       </div>
 
       <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1200">
-        <div class="image-frame">
-          <!-- Salve a foto principal na pasta img/ com o nome foto-hero.jpg -->
-          <img src="img/foto-hero.jpg" alt="Dra. Milena Del Masso" />
+        <div class="image-arch-frame">
+          <!-- Certifique-se de que a foto está na pasta img com o nome exato -->
+          <img src="img/foto-hero.jpg" alt="Dra. Milena Del Masso" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80'" />
         </div>
       </div>
     </div>
@@ -76,9 +76,9 @@
   <section class="sobre section-alt" id="sobre">
     <div class="container sobre-grid">
       <div class="sobre-image" data-aos="fade-up" data-aos-duration="1000">
-        <div class="image-frame secondary-frame">
-          <!-- Salve a segunda foto na pasta img/ com o nome foto-sobre.jpg -->
-          <img src="img/foto-sobre.jpg" alt="Dra. Milena Del Masso - Consultório" />
+        <div class="image-sobre-frame">
+          <!-- Foto horizontal com logo e Dra. Milena -->
+          <img src="img/foto-sobre.jpg" alt="Dra. Milena Del Masso - Atendimento" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80'" />
         </div>
       </div>
 
@@ -113,7 +113,7 @@
           <div class="card-icon"><i class="fa-solid fa-sparkles"></i></div>
           <h3>Toxina Botulínica</h3>
           <p>Prevenção e suavização de linhas de expressão mantendo a naturalidade e leveza do olhar.</p>
-          <a href="#" class="card-link whatsapp-btn" data-msg="Olá, Dra. Milena! Gostaria de saber mais sobre Toxina Botulínica.">
+          <a href="#" class="card-link whatsapp-btn" data-msg="Olá! Gostaria de saber mais sobre Toxina Botulínica.">
             Agendar consulta <i class="fa-solid fa-arrow-right"></i>
           </a>
         </article>
@@ -122,7 +122,7 @@
           <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
           <h3>Bioestimuladores de Colágeno</h3>
           <p>Recuperação da firmeza, melhora da qualidade dérmica e estímulo gradual da produção natural de colágeno.</p>
-          <a href="#" class="card-link whatsapp-btn" data-msg="Olá, Dra. Milena! Gostaria de saber mais sobre Bioestimuladores de Colágeno.">
+          <a href="#" class="card-link whatsapp-btn" data-msg="Olá! Gostaria de saber mais sobre Bioestimuladores de Colágeno.">
             Agendar consulta <i class="fa-solid fa-arrow-right"></i>
           </a>
         </article>
@@ -131,7 +131,7 @@
           <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
           <h3>Preenchimento Facial</h3>
           <p>Reestruturação de contornos, hidratação labial e equilíbrio facial com ácido hialurônico de alta performance.</p>
-          <a href="#" class="card-link whatsapp-btn" data-msg="Olá, Dra. Milena! Gostaria de saber mais sobre Preenchimento Facial.">
+          <a href="#" class="card-link whatsapp-btn" data-msg="Olá! Gostaria de saber mais sobre Preenchimento Facial.">
             Agendar consulta <i class="fa-solid fa-arrow-right"></i>
           </a>
         </article>
@@ -140,7 +140,7 @@
           <div class="card-icon"><i class="fa-solid fa-spa"></i></div>
           <h3>Gerenciamento da Pele</h3>
           <p>Microagulhamento, peelings químicos e intradermoterapia para tratar manchas, poros e viço da pele.</p>
-          <a href="#" class="card-link whatsapp-btn" data-msg="Olá, Dra. Milena! Gostaria de saber mais sobre Gerenciamento da Pele.">
+          <a href="#" class="card-link whatsapp-btn" data-msg="Olá! Gostaria de saber mais sobre Gerenciamento da Pele.">
             Agendar consulta <i class="fa-solid fa-arrow-right"></i>
           </a>
         </article>
@@ -254,7 +254,7 @@
         <a href="https://instagram.com/drmilenadelmasso" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
           <i class="fa-brands fa-instagram"></i> @drmilenadelmasso
         </a>
-        <a href="#" class="whatsapp-btn" data-msg="Olá, Dra. Milena! Gostaria de mais informações." aria-label="WhatsApp">
+        <a href="#" class="whatsapp-btn" data-msg="Olá, Dra. Milena! Vim pelo site e gostaria de agendar um horário." aria-label="WhatsApp">
           <i class="fa-brands fa-whatsapp"></i> (14) 98148-4765
         </a>
       </div>
