@@ -620,6 +620,22 @@ html {
   transition: left 0.65s ease;
 }
 
+/* Ajuste da foto horizontal/quadrada da seção Sobre (evita cortar a logo) */
+.secondary-frame {
+  padding: 0;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.secondary-frame img {
+  width: 100%;
+  height: auto;        /* Respeita a proporção original da foto sem cortar */
+  max-height: 520px;
+  object-fit: contain; /* Garante que a logo inteira e ela apareçam sem zoom */
+  border-radius: 22px;
+  display: block;
+}
+
 .btn-primary:hover::before {
   left: 130%;
 }
