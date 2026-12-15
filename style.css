@@ -17,6 +17,11 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
 body {
   background-color: var(--bg-main);
   color: var(--text-dark);
@@ -29,12 +34,6 @@ body {
   width: 90%;
   max-width: 1140px;
   margin: 0 auto;
-}
-
-/* Scroll suave nativo */
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
 }
 
 /* Barra de progresso dourada no topo */
@@ -273,7 +272,7 @@ h1, h2, h3 {
   gap: 15px;
 }
 
-/* Moldura em Arco (Hero) - Como no preview */
+/* Moldura em Arco (Hero) */
 .image-arch-frame {
   position: relative;
   border-radius: 240px 240px 24px 24px;
@@ -318,10 +317,10 @@ section {
   color: var(--text-muted);
 }
 
-/* Sobre - Moldura Horizontal Limpa sem Corte */
+/* Sobre - Moldura abraça a foto exata sem faixas laterais */
 .sobre-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 0.9fr 1.1fr;
   align-items: center;
   gap: 50px;
 }
@@ -332,15 +331,14 @@ section {
   padding: 10px;
   background-color: var(--bg-main);
   box-shadow: 0 10px 30px rgba(74, 51, 38, 0.05);
-  overflow: hidden;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
 }
 
 .image-sobre-frame img {
   width: 100%;
   height: auto;
-  max-height: 420px;
-  object-fit: contain;
-  background-color: #3b281f; /* Fundo que combina com o painel escuro da foto se necessário */
   border-radius: 16px;
   display: block;
 }
@@ -662,7 +660,7 @@ section {
 
   .image-arch-frame,
   .image-sobre-frame {
-    max-width: 480px;
+    max-width: 440px;
     margin: 0 auto;
   }
 
