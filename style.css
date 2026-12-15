@@ -623,3 +623,81 @@ html {
 .btn-primary:hover::before {
   left: 130%;
 }
+
+/* Enquadramento das fotos oficiais */
+.image-frame img {
+  object-position: top center;
+}
+
+/* Seção de Localização */
+.loc-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.loc-info h2 {
+  font-size: 2.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.loc-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 1.3rem;
+}
+
+.loc-detail i {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--bg-alt);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.loc-detail strong {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  margin-bottom: 2px;
+}
+
+.loc-detail p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.loc-map {
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--gold);
+  padding: 8px;
+  background-color: var(--bg-alt);
+  box-shadow: 0 12px 30px rgba(74, 51, 38, 0.06);
+}
+
+.loc-map iframe {
+  border-radius: 15px;
+  display: block;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 860px) {
+  .loc-grid {
+    grid-template-columns: 1fr;
+  }
+}
