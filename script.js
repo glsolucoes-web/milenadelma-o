@@ -117,7 +117,7 @@ window.addEventListener('scroll', () => {
 });
 
 // Configuração centralizada do WhatsApp
-const WHATSAPP_NUMBER = '5514999999999';
+const WHATSAPP_NUMBER = '5514981484765';
 
 document.querySelectorAll('.whatsapp-btn').forEach(button => {
   button.addEventListener('click', (e) => {
